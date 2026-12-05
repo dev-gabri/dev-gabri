@@ -31,7 +31,7 @@ Meu trabalho reúne conectividade, administração de ambientes, diagnóstico de
 
 ![Redes LAN e WAN](https://custom-icon-badges.demolab.com/badge/Redes%20LAN%20e%20WAN-172C42?style=for-the-badge&logo=globe&logoColor=white)
 ![VLANs](https://custom-icon-badges.demolab.com/badge/VLANs-172C42?style=for-the-badge&logo=server&logoColor=white)
-![Wi-Fi](https://custom-icon-badges.demolab.com/badge/Wi-Fi-172C42?style=for-the-badge&logo=broadcast&logoColor=white)
+![Wi-Fi](https://custom-icon-badges.demolab.com/badge/Wi--Fi-172C42?style=for-the-badge&logo=broadcast&logoColor=white)
 ![Monitoramento](https://custom-icon-badges.demolab.com/badge/Monitoramento-172C42?style=for-the-badge&logo=pulse&logoColor=white)
 ![Segurança](https://custom-icon-badges.demolab.com/badge/Seguran%C3%A7a-172C42?style=for-the-badge&logo=shield&logoColor=white)
 
@@ -79,13 +79,12 @@ Meu trabalho reúne conectividade, administração de ambientes, diagnóstico de
 <div align="center">
 
 <a href="https://github.com/dev-gabri">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-gabri&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;title_color=38bdf8&amp;icon_color=38bdf8&amp;rank_icon=github&amp;hide=issues&amp;locale=pt-br" alt="Estatísticas públicas de Gabriel no GitHub" />
-</a>
-<a href="https://github.com/dev-gabri?tab=repositories">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-gabri&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;theme=transparent&amp;title_color=38bdf8&amp;locale=pt-br" alt="Linguagens mais utilizadas nos repositórios públicos" />
+  <img src="./assets/portfolio-stats.svg" width="100%" alt="Recorte de atividade: 93 contribuições e cinco projetos públicos, em 5 de dezembro de 2026" />
 </a>
 
-<sub>As métricas refletem a atividade e o código público no GitHub; não representam níveis de proficiência.</sub>
+[Ver atividade atualizada no GitHub](https://github.com/dev-gabri) · [Explorar repositórios](https://github.com/dev-gabri?tab=repositories)
+
+<sub>Recorte de 05/12/2026. A atividade atualizada aparece no gráfico nativo do GitHub, abaixo dos repositórios fixados. A distribuição indica a linguagem principal por projeto, não proficiência.</sub>
 
 </div>
 
