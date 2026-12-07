@@ -6,18 +6,6 @@ Estudo Análise e Desenvolvimento de Sistemas na UniEVANGÉLICA e tenho interess
 
 Uso o GitHub para reunir projetos, laboratórios e estudos. Gosto de explorar como as aplicações se comunicam, como os dados são armazenados e como os sistemas se integram.
 
-## Projetos em destaque
-
-| Projeto | O que faz | Tecnologias |
-| :--- | :--- | :--- |
-| [Frota Max Web](https://github.com/dev-gabri/frotamax-web) | Painel administrativo de veículos, condutores, reservas, devoluções e histórico. | React, TypeScript, Node.js, PostgreSQL |
-| [Frota Max Mobile](https://github.com/dev-gabri/frotamax-mobile) | Aplicativo Android para registro de quilometragem, checklists e ocorrências, com armazenamento local. | Kotlin, Room, SQLite |
-| [Controle de Mercadorias](https://github.com/dev-gabri/controle-mercadorias-backend) | API para cadastro de empresas e registro de compras e pagamentos. | JavaScript, Express, Supabase |
-| [Gestor de Dívidas](https://github.com/dev-gabri/gestor-de-dividas) | Aplicativo desktop para registro de vendas a prazo, pagamentos e consulta de extratos de clientes. | Electron, React, TypeScript, Supabase |
-| [Amex Travel](https://github.com/dev-gabri/site_amex_travel) | Site institucional de uma operadora de viagens. | HTML, CSS, JavaScript, Vite |
-
-O Frota Max é um projeto extensionista da faculdade. Os módulos web e mobile têm escopos próprios; a integração entre eles ainda está em planejamento.
-
 ## Tecnologias
 
 ### Infraestrutura
