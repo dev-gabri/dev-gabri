@@ -1,10 +1,10 @@
-<img src="./assets/banner.svg" width="100%" alt="Gabriel França, analista de suporte técnico sênior. Infraestrutura de TI e redes." />
+<img src="./assets/banner.svg" width="100%" alt="Gabriel França — infraestrutura, redes e desenvolvimento. Topologia de rede animada." />
 
 ## Sobre mim
 
-Sou analista de suporte técnico sênior e estudante de Análise e Desenvolvimento de Sistemas na UniEVANGÉLICA. Trabalho com infraestrutura de TI em ambientes corporativos e industriais, principalmente com redes, conectividade e monitoramento.
+Estudo Análise e Desenvolvimento de Sistemas na UniEVANGÉLICA e tenho interesse em redes de computadores, infraestrutura e desenvolvimento de software.
 
-No dia a dia, atuo no diagnóstico de incidentes, na administração de redes LAN/WAN e Wi-Fi e em projetos de modernização de infraestrutura. Na faculdade, desenvolvo aplicações web e Android. Tenho me dedicado também a automação e segurança de redes.
+Uso o GitHub para reunir projetos, laboratórios e estudos. Gosto de explorar como as aplicações se comunicam, como os dados são armazenados e como os sistemas se integram.
 
 ## Projetos em destaque
 

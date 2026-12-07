@@ -1,11 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-labelledby="title desc">
-<title id="title">Gabriel França | Infraestrutura de TI e redes</title><desc id="desc">Identidade visual em grafite e azul, com diagrama de rede.</desc>
-<defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1019"/><stop offset="1" stop-color="#111e2e"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ab9e0" stroke-opacity=".06"/></pattern><clipPath id="clip"><rect width="1200" height="248" rx="16"/></clipPath></defs>
-<g clip-path="url(#clip)"><rect width="1200" height="248" fill="url(#grad)"/><rect width="1200" height="248" fill="url(#grid)"/><rect width="5" height="248" fill="#38bdf8"/>
-<g font-family="Arial, Helvetica, sans-serif"><text x="42" y="40" fill="#7dd3fc" font-size="15" font-weight="600" letter-spacing="2.5">@DEV-GABRI  /  PORTFÓLIO</text><text x="40" y="103" fill="#f4f7fb" font-size="54" font-weight="700" letter-spacing="-1.5">Gabriel França</text><text x="43" y="152" fill="#c1d5e6" font-size="30" font-weight="500">Infraestrutura de TI e redes</text><text x="45" y="196" fill="#a9bfd3" font-size="20">Suporte técnico sênior · Desenvolvimento de sistemas</text></g>
-<g transform="translate(900 124)" stroke-linecap="round" stroke-linejoin="round">
-<circle r="94" fill="none" stroke="#31495e" stroke-width="1" stroke-dasharray="3 6"/><circle r="65" fill="none" stroke="#31495e" stroke-width="1"/>
-<g stroke="#547b9c" stroke-width="2" fill="none"><path d="M-35 0H-104V-48H-155M-35 0H-104V48H-155M35 0H105V-48H156M35 0H105V48H156M0-35V-84M0 35V84"/></g>
-<g fill="#0e1a26" stroke="#5cbfeb" stroke-width="1.7"><rect x="-35" y="-35" width="70" height="70" rx="14"/><rect x="-185" y="-69" width="52" height="42" rx="9"/><rect x="-185" y="27" width="52" height="42" rx="9"/><rect x="134" y="-69" width="52" height="42" rx="9"/><rect x="134" y="27" width="52" height="42" rx="9"/><circle cy="-92" r="7"/><circle cy="92" r="7"/></g>
-<g stroke="#9edfff" stroke-width="2" fill="none"><rect x="-23" y="-12" width="46" height="24" rx="4"/><path d="M-15-3h5m5 0h5m5 0h5m5 0h2M-15 4h5m5 0h5m5 0h5m5 0h2M-167-55h16v14h-16zM-165-39h12M-168 45q9-10 18 0m-15 5q6-6 12 0m-7 5h1M154-57l6-4 6 4v9l-6 6-6-6zM153 39l-7 8 7 8m14-16 7 8-7 8m-3-17-7 18"/></g>
-<g fill="#67e8f9"><circle cx="-104" cy="0" r="3.5"/><circle cx="105" cy="0" r="3.5"/></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
+  <title id="title">Gabriel França — Infraestrutura, redes e desenvolvimento</title>
+  <desc id="desc">Banner azul-marinho com topologia de rede, fluxo de dados animado e nome Gabriel França.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".65">
+      <stop stop-color="#071320"/><stop offset=".58" stop-color="#0c2034"/><stop offset="1" stop-color="#142b44"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38bdf8"/><stop offset=".54" stop-color="#3b82f6"/><stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#173a56"/><stop offset="1" stop-color="#102539"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#38bdf8" stop-opacity=".23"/><stop offset=".60" stop-color="#38bdf8" stop-opacity=".09"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a8d7ff" stroke-opacity=".07"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="288" rx="18"/></clipPath>
+    <style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="288" fill="url(#bg)"/>
+    <rect width="1200" height="288" fill="url(#grid)"/>
+    <ellipse cx="940" cy="144" rx="300" ry="224" fill="url(#glow)"/>
+    <rect width="1200" height="4" fill="url(#accent)"/>
+    <rect x="48" y="38" width="123" height="28" rx="14" fill="#112e45" stroke="#3a9bd4" stroke-opacity=".68"/>
+    <circle cx="65" cy="52" r="3.8" fill="#67d6ff"/>
+    <text x="77" y="56.5" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#c4eaff">PORTFÓLIO</text>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <text x="46" y="140" font-size="65" font-weight="700" letter-spacing="-2.1" fill="#f2f8ff">Gabriel França</text>
+      <rect x="50" y="159" width="78" height="3.5" rx="1.75" fill="url(#accent)"/>
+      <text x="50" y="201" font-size="25" font-weight="400" fill="#c3def4">Infraestrutura · Redes · Desenvolvimento</text>
+      <text x="50" y="241" font-size="17" fill="#86b7d8" letter-spacing=".5">@dev-gabri</text>
+    </g>
+    <g transform="translate(927 144)" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Topologia: enlaces físicos e camada de comunicação. -->
+      <g fill="none" stroke="#4798d5" stroke-width="1.6" opacity=".58">
+        <path d="M-48 -25 C-84 -48 -100 -73 -142 -73"/><path d="M-142 73 C-100 73 -82 48 -48 25"/><path d="M36 -42 C68 -80 86 -91 127 -91"/><path d="M164 0 H55"/><path d="M37 42 C68 79 91 91 127 91"/>
+        <path d="M-164 -50V50M149 -69L170 -25M170 25L149 69" stroke-dasharray="4 6" opacity=".7"/>
+      </g>
+      <g fill="none" stroke="#5cc6f9" stroke-width="1">
+        <circle r="62" opacity=".30" stroke-dasharray="4 6"/>
+        <circle r="84" opacity=".10"/>
+        <circle class="motion" r="52" opacity=".40">
+          <animate attributeName="r" values="51;78;51" dur="5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".44;0;.44" dur="5s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <!-- Elementos no primeiro plano. -->
+      <g fill="url(#node)" stroke="#62bff4" stroke-width="1.7">
+        <rect x="-49" y="-49" width="98" height="98" rx="20"/>
+        <circle cx="-164" cy="-73" r="22"/>
+        <circle cx="-164" cy="73" r="22"/>
+        <circle cx="149" cy="-91" r="22"/>
+        <circle cx="184" cy="0" r="22"/>
+        <circle cx="149" cy="91" r="22"/>
+      </g>
+      <g fill="none" stroke="#c0e9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <!-- switch central -->
+        <rect x="-31" y="-14" width="62" height="29" rx="5"/>
+        <path d="M-22 -6h6m5 0h6m5 0h6m5 0h6m5 0h3M-22 4h6m5 0h6m5 0h6m5 0h6m5 0h3"/>
+        <!-- computador -->
+        <rect x="-175" y="-82" width="22" height="15" rx="2"/><path d="M-164 -67v6m-6 0h12"/>
+        <!-- wifi -->
+        <path d="M-176 68q12-12 24 0m-20 5q8-8 16 0m-12 6q4-4 8 0"/>
+        <circle cx="-164" cy="84" r="1.3" fill="#c0e9ff" stroke="none"/>
+        <!-- segurança -->
+        <path d="M149 -103l10 4v8c0 6-5 11-10 14-5-3-10-8-10-14v-8zM145 -90l3 3 6-7"/>
+        <!-- código -->
+        <path d="M177 -6l-7 6 7 6m14-12 7 6-7 6m-5-15-4 18"/>
+        <!-- dados -->
+        <ellipse cx="149" cy="83" rx="10" ry="4.5"/><path d="M139 83v15c0 6 20 6 20 0V83m-20 7c0 6 20 6 20 0"/>
+      </g>
+      <g fill="#66d7ff">
+        <circle cx="-30" cy="-27" r="3"/><circle cx="-19" cy="-27" r="3"/><circle cx="-8" cy="-27" r="3"/>
+      </g>
+      <g class="motion" opacity="0.95">
+  <circle r="7" fill="#38bdf8" opacity=".15"/>
+  <circle r="3.2" fill="#9eeaff"/>
+  <animateMotion path="M-48 -25 C-84 -48 -100 -73 -142 -73" dur="3.4s" begin="0s" repeatCount="indefinite" calcMode="linear"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.84;1" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+</g>
+<g class="motion" opacity="0.95">
+  <circle r="7" fill="#38bdf8" opacity=".15"/>
+  <circle r="3.2" fill="#9eeaff"/>
+  <animateMotion path="M-142 73 C-100 73 -82 48 -48 25" dur="3.8s" begin="-1.5s" repeatCount="indefinite" calcMode="linear"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.84;1" dur="3.8s" begin="-1.5s" repeatCount="indefinite"/>
+</g>
+<g class="motion" opacity="0.95">
+  <circle r="7" fill="#38bdf8" opacity=".15"/>
+  <circle r="3.2" fill="#9eeaff"/>
+  <animateMotion path="M36 -42 C68 -80 86 -91 127 -91" dur="3.6s" begin="-1.3s" repeatCount="indefinite" calcMode="linear"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.84;1" dur="3.6s" begin="-1.3s" repeatCount="indefinite"/>
+</g>
+<g class="motion" opacity="0.95">
+  <circle r="7" fill="#38bdf8" opacity=".15"/>
+  <circle r="3.2" fill="#9eeaff"/>
+  <animateMotion path="M164 0 H55" dur="3.0s" begin="-0.8s" repeatCount="indefinite" calcMode="linear"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.84;1" dur="3.0s" begin="-0.8s" repeatCount="indefinite"/>
+</g>
+<g class="motion" opacity="0.95">
+  <circle r="7" fill="#38bdf8" opacity=".15"/>
+  <circle r="3.2" fill="#9eeaff"/>
+  <animateMotion path="M37 42 C68 79 91 91 127 91" dur="4.1s" begin="-2.6s" repeatCount="indefinite" calcMode="linear"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.10;.84;1" dur="4.1s" begin="-2.6s" repeatCount="indefinite"/>
+</g>
+    </g>
+  </g>
+  <rect x=".7" y=".7" width="1198.6" height="286.6" rx="17.4" fill="none" stroke="#3e7ca7" stroke-opacity=".42"/>
+</svg>
