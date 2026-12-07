@@ -1,96 +1,39 @@
-<div align="center">
+<img src="./assets/banner.svg" width="100%" alt="Gabriel França, analista de suporte técnico sênior. Infraestrutura de TI e redes." />
 
-<img src="./assets/banner.svg" alt="Gabriel França — Infraestrutura de TI, Redes e Desenvolvimento" width="100%" />
+# Gabriel França
 
-[![GitHub](https://img.shields.io/badge/GitHub-@dev--gabri-172c42?style=flat-square&logo=github&logoColor=white)](https://github.com/dev-gabri)
-[![Projetos](https://custom-icon-badges.demolab.com/badge/Portf%C3%B3lio-Projetos-0369a1?style=flat-square&logo=repo&logoColor=white)](#-projetos-em-destaque)
-![Brasil](https://img.shields.io/badge/Brasil-0F766E?style=flat-square)
+Sou analista de suporte técnico sênior e estudante de Análise e Desenvolvimento de Sistemas na UniEVANGÉLICA. Trabalho com infraestrutura de TI em ambientes corporativos e industriais, principalmente com redes, conectividade e monitoramento.
 
-</div>
+No dia a dia, atuo no diagnóstico de incidentes, na administração de redes LAN/WAN e Wi-Fi e em projetos de modernização de infraestrutura. Na faculdade, desenvolvo aplicações web e Android. Tenho me dedicado também a automação e segurança de redes.
 
-## Sobre mim
+## Projetos em destaque
 
-Sou **Gabriel França**, profissional de Tecnologia da Informação com atuação em **infraestrutura e redes corporativas**, e acadêmico de **Análise e Desenvolvimento de Sistemas** na UniEVANGÉLICA.
-
-Meu trabalho reúne conectividade, administração de ambientes, diagnóstico de incidentes e desenvolvimento de aplicações. Busco transformar necessidades reais em soluções tecnológicas seguras, bem documentadas, eficientes e fáceis de manter.
-
-- **Infraestrutura e conectividade:** redes LAN/WAN, VLANs, roteamento, Wi-Fi corporativo, fibra óptica e monitoramento.
-- **Desenvolvimento de software:** aplicações web, APIs REST, bancos de dados relacionais e desenvolvimento Android.
-- **Aprendizado contínuo:** arquitetura de sistemas, automação, segurança da informação e boas práticas de engenharia de software.
-
-## Tecnologias e ferramentas
-
-### Infraestrutura, redes e segurança
-
-![Cisco](https://img.shields.io/badge/Cisco-172C42?style=for-the-badge&logo=cisco&logoColor=FFFFFF)
-![Fortinet](https://img.shields.io/badge/Fortinet-172C42?style=for-the-badge&logo=fortinet&logoColor=FFFFFF)
-![MikroTik](https://img.shields.io/badge/MikroTik-172C42?style=for-the-badge&logo=mikrotik&logoColor=FFFFFF)
-![Meraki](https://img.shields.io/badge/Meraki-172C42?style=for-the-badge&logo=cisco&logoColor=FFFFFF)
-![Cambium Networks](https://img.shields.io/badge/Cambium%20Networks-172C42?style=for-the-badge)
-![Zabbix](https://img.shields.io/badge/Zabbix-172C42?style=for-the-badge&logo=zabbix&logoColor=FFFFFF)
-
-![Redes LAN e WAN](https://custom-icon-badges.demolab.com/badge/Redes%20LAN%20e%20WAN-172C42?style=for-the-badge&logo=globe&logoColor=white)
-![VLANs](https://custom-icon-badges.demolab.com/badge/VLANs-172C42?style=for-the-badge&logo=server&logoColor=white)
-![Wi-Fi](https://custom-icon-badges.demolab.com/badge/Wi--Fi-172C42?style=for-the-badge&logo=broadcast&logoColor=white)
-![Monitoramento](https://custom-icon-badges.demolab.com/badge/Monitoramento-172C42?style=for-the-badge&logo=pulse&logoColor=white)
-![Segurança](https://custom-icon-badges.demolab.com/badge/Seguran%C3%A7a-172C42?style=for-the-badge&logo=shield&logoColor=white)
-
-### Desenvolvimento web e back-end
-
-![JavaScript](https://img.shields.io/badge/JavaScript-172C42?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-172C42?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-172C42?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-172C42?style=for-the-badge&logo=nodedotjs&logoColor=83CD29)
-![Express](https://img.shields.io/badge/Express-172C42?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![HTML5](https://img.shields.io/badge/HTML5-172C42?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-172C42?style=for-the-badge&logo=css&logoColor=60A5FA)
-
-### Mobile e ambientes de trabalho
-
-![Android](https://img.shields.io/badge/Android-172C42?style=for-the-badge&logo=android&logoColor=3DDC84)
-![Kotlin](https://img.shields.io/badge/Kotlin-172C42?style=for-the-badge&logo=kotlin&logoColor=A97BFF)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-172C42?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
-![macOS](https://img.shields.io/badge/macOS-172C42?style=for-the-badge&logo=apple&logoColor=FFFFFF)
-![Linux](https://img.shields.io/badge/Linux-172C42?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-172C42?style=for-the-badge&logo=ubuntu&logoColor=E95420)
-![Windows](https://custom-icon-badges.demolab.com/badge/Windows-172C42?style=for-the-badge&logo=device-desktop&logoColor=white)
-
-### Banco de dados, versionamento e produtividade
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172C42?style=for-the-badge&logo=postgresql&logoColor=78A9E4)
-![SQLite](https://img.shields.io/badge/SQLite-172C42?style=for-the-badge&logo=sqlite&logoColor=8BD5F4)
-![Supabase](https://img.shields.io/badge/Supabase-172C42?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![DBeaver](https://img.shields.io/badge/DBeaver-172C42?style=for-the-badge&logo=dbeaver&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-172C42?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-172C42?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Figma](https://img.shields.io/badge/Figma-172C42?style=for-the-badge&logo=figma&logoColor=F24E1E)
-
-## 📂 Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
+| Projeto | O que faz | Tecnologias |
 | :--- | :--- | :--- |
-| [**Frota Max Web**](https://github.com/dev-gabri/frotamax-web) | Sistema administrativo de gestão de frotas, com controle de veículos, condutores, reservas e histórico de utilização. Projeto extensionista. | React · TypeScript · Node.js · PostgreSQL |
-| [**Frota Max Mobile**](https://github.com/dev-gabri/frotamax-mobile) | Aplicativo Android nativo para registros de quilometragem, checklists, ocorrências e histórico de veículos. Projeto extensionista. | Kotlin · Android · Room / SQLite |
-| [**Controle de Mercadorias**](https://github.com/dev-gabri/controle-mercadorias-backend) | Back-end para gestão de entradas de mercadorias, compras, empresas e pagamentos. | JavaScript · Node.js · Express · Supabase |
-| [**Gestor de Dívidas**](https://github.com/dev-gabri/gestor-de-dividas) | Aplicação desktop para cadastro de clientes, vendas a prazo, pagamentos e extratos. | TypeScript |
+| [Frota Max Web](https://github.com/dev-gabri/frotamax-web) | Painel administrativo de veículos, condutores, reservas, devoluções e histórico. | React, TypeScript, Node.js, PostgreSQL |
+| [Frota Max Mobile](https://github.com/dev-gabri/frotamax-mobile) | Aplicativo Android para registrar quilometragem, checklists e ocorrências, com armazenamento local. | Kotlin, Room, SQLite |
+| [Controle de Mercadorias](https://github.com/dev-gabri/controle-mercadorias-backend) | API para cadastro de empresas e registro de compras e pagamentos. | JavaScript, Express, Supabase |
+| [Gestor de Dívidas](https://github.com/dev-gabri/gestor-de-dividas) | Aplicativo desktop para registrar vendas a prazo, pagamentos e consultar extratos de clientes. | Electron, React, TypeScript, Supabase |
+| [Amex Travel](https://github.com/dev-gabri/site_amex_travel) | Site institucional de uma operadora de viagens. | HTML, CSS, JavaScript, Vite |
 
-## 📊 Atividade no GitHub
+O Frota Max é um projeto extensionista da faculdade. Os módulos web e mobile têm escopos próprios; a integração entre eles ainda está em planejamento.
 
-<div align="center">
+## Tecnologias
 
-<a href="https://github.com/dev-gabri">
-  <img src="./assets/portfolio-stats.svg" width="100%" alt="Recorte de atividade: 93 contribuições e cinco projetos públicos, em 5 de dezembro de 2026" />
-</a>
+### Infraestrutura
 
-[Ver atividade atualizada no GitHub](https://github.com/dev-gabri) · [Explorar repositórios](https://github.com/dev-gabri?tab=repositories)
+Redes LAN/WAN, VLANs, roteamento, Wi-Fi, firewall, Windows Server, virtualização e monitoramento.
 
-<sub>Recorte de 05/12/2026. A atividade atualizada aparece no gráfico nativo do GitHub, abaixo dos repositórios fixados. A distribuição indica a linguagem principal por projeto, não proficiência.</sub>
+<img src="./assets/stack-infra.svg" width="100%" alt="Cisco, Fortinet, Meraki, Cambium, MikroTik, Zabbix, Grafana; Windows, macOS, Linux, Ubuntu, VMware e Docker" />
 
-</div>
+### Desenvolvimento e laboratório
 
----
+Tecnologias que uso nos projetos acadêmicos, aplicações pessoais e estudos.
 
-<div align="center">
-  <strong>Infraestrutura que conecta. Software que resolve.</strong><br />
-  <sub>Obrigado pela visita! Explore meus projetos e acompanhe minha evolução profissional.</sub>
-</div>
+<img src="./assets/stack-dev.svg" width="100%" alt="JavaScript, TypeScript, React, Node.js, Express, HTML5, CSS; Android, Kotlin, Android Studio, PostgreSQL, SQLite, Supabase, DBeaver; Git, GitHub e Figma" />
+
+## Atividade e repositórios
+
+[Ver todos os repositórios públicos](https://github.com/dev-gabri?tab=repositories) · [Acompanhar contribuições](https://github.com/dev-gabri#contribution-activity)
+
+<sub>Anápolis, Goiás · Os ícones de marca são do projeto [Simple Icons](https://github.com/simple-icons/simple-icons); os ícones de categoria são próprios.</sub>
